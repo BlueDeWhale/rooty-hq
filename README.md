@@ -55,4 +55,4 @@ This writes a new `model.json`. The website already has its own copy of the mode
 ## Team
 - BlueDeWhale: data, demand forecast and prototype
 - Jin: strategy, testing and A&W research
-- Win: costs, profit model and number checks
+- Win: costs, profit model and number checks 
