@@ -51,3 +51,7 @@ This writes a new `model.json`. The website already has its own copy of the mode
 - Changes you make on the page are saved only in your own browser.
 - The font comes from Google Fonts. Without internet, the page uses a normal font.
 - Built with the help of AI tools.
+
+## Team
+- BlueDeWhale: data, demand forecast and prototype
+- Jin: strategy, testing and A&W research
